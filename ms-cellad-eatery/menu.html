@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Menu | M/S CELLAD EATERY — Salads, Bowls, Wraps &amp; Cold-Pressed Juices</title>
+  <meta name="description" content="Browse M/S CELLAD EATERY's fresh menu of Signature Salads, Grain & Protein Bowls, Wraps & Sandwiches, and Cold-Pressed Juices with Jain, Vegan, and High-Protein filters.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-strip__inner">
+      <div class="top-strip__meta">
+        <span class="top-strip__badge">MSME UDYAM-GJ-01-0024967</span>
+      </div>
+      <div class="top-strip__meta">
+        <span><strong>NIC 56101:</strong> Restaurants Without Bars</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand" aria-label="M/S CELLAD EATERY Home">
+        <svg class="brand__emblem" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="56" height="56" rx="14" fill="#E9F2EC" stroke="#275137" stroke-width="2"/>
+          <path d="M28 11C21 15 19 22 24 27C29 22 35 15 28 11Z" fill="#275137"/>
+          <path d="M36 15C31 18 29.5 23.5 32.5 27.5C36.5 25 39.5 19.5 36 15Z" fill="#B85C38"/>
+          <path d="M20 15C16.5 19.5 19.5 25 23.5 27.5C26.5 23.5 25 18 20 15Z" fill="#467E5A"/>
+          <path d="M12 31H44C43.2 39.5 36.4 45 28 45C19.6 45 12.8 39.5 12 31Z" fill="#275137"/>
+          <path d="M17 35H39" stroke="#E9F2EC" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <div class="brand__text">
+          <span class="brand__name">M/S CELLAD EATERY</span>
+          <span class="brand__sub">Panjarapole, Ahmedabad · Since 1996</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        Menu
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Heritage</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="dining.html">Dining &amp; Boxes</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="dining.html#bowl-builder" class="btn btn-primary btn-sm">Build Custom Bowl</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>Fresh Menu</span>
+        </nav>
+        <h1>Fresh Seasonal Menu</h1>
+        <p class="lead">Filter by category or dietary preference across our salads, warm bowls, artisan wraps, and cold-pressed juices.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-panel">
+          <div class="filter-row">
+            <div class="filter-tabs" role="tablist" aria-label="Menu Category">
+              <button type="button" class="filter-btn is-active" data-category="all">All Categories</button>
+              <button type="button" class="filter-btn" data-category="Signature Salads">Signature Salads</button>
+              <button type="button" class="filter-btn" data-category="Grain & Protein Bowls">Grain &amp; Protein Bowls</button>
+              <button type="button" class="filter-btn" data-category="Wraps & Sandwiches">Wraps &amp; Sandwiches</button>
+              <button type="button" class="filter-btn" data-category="Fresh Cold-Pressed Juices">Fresh Cold-Pressed Juices</button>
+            </div>
+            <div class="search-box">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <label for="cellad-search" class="sr-only">Search fresh menu</label>
+              <input type="search" id="cellad-search" placeholder="Search quinoa, paneer, avocado, juice...">
+            </div>
+          </div>
+
+          <div class="filter-row" style="padding-top:10px; border-top:1px solid var(--border);">
+            <div class="filter-tabs" aria-label="Dietary Filter">
+              <span style="font-size:0.82rem; font-weight:700; color:var(--ink-muted); align-self:center; margin-right:4px;">Dietary:</span>
+              <button type="button" class="diet-btn is-active" data-diet="all">All Diets</button>
+              <button type="button" class="diet-btn" data-diet="Jain-Friendly">Jain-Friendly</button>
+              <button type="button" class="diet-btn" data-diet="High-Protein">High-Protein</button>
+              <button type="button" class="diet-btn" data-diet="Vegan">Vegan</button>
+            </div>
+            <span id="cellad-count" style="font-size:0.86rem; color:var(--ink-muted); font-weight:600;">12 fresh items shown</span>
+          </div>
+        </div>
+
+        <div id="cellad-menu-grid" class="menu-grid">
+          <!-- Signature Salads -->
+          <article class="menu-card" data-category="Signature Salads" data-diet="Jain-Friendly High-Protein">
+            <div>
+              <div class="menu-card__badges">
+                <span class="tag-pill">Signature Salads</span>
+                <span class="tag-pill tag-pill--diet">Jain-Friendly</span>
+                <span class="tag-pill tag-pill--diet">High-Protein</span>
+              </div>
+              <h3 style="margin-top:12px;">Panjarapole Herb &amp; Sprout Crunch</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">1996 house classic: chilled iceberg, baby spinach, steamed moong sprouts, pomegranate, roasted pumpkin seeds &amp; lemon-mint vinaigrette.</p>
+            </div>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹210</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-order-item="Panjarapole Herb & Sprout Crunch">Inquire / Order</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="Signature Salads" data-diet="Vegan">
+            <div>
+              <div class="menu-card__badges">
+                <span class="tag-pill">Signature Salads</span>
+                <span class="tag-pill tag-pill--diet">Vegan</span>
+              </div>
+              <h3 style="margin-top:12px;">Mediterranean Olive &amp; Chickpea Toss</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Romaine greens, Kalamata olives, roasted kabuli chana, cherry tomato, crisp cucumber &amp; cold-pressed oregano olive dressing.</p>
+            </div>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹235</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-order-item="Mediterranean Olive & Chickpea Toss">Inquire / Order</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="Signature Salads" data-diet="High-Protein">
+            <div>
+              <div class="menu-card__badges">
+                <span class="tag-pill">Signature Salads</span>
+                <span class="tag-pill tag-pill--diet">High-Protein</span>
+              </div>
+              <h3 style="margin-top:12px;">Feta, Watermelon &amp; Roasted Walnut Salad</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Chilled seasonal melon cubes, crumbled Greek-style feta, rocket leaves, toasted walnuts &amp; aged balsamic glaze.</p>
+            </div>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹255</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-order-item="Feta, Watermelon & Roasted Walnut Salad">Inquire / Order</button>
+            </div>
+          </article>
+
+          <!-- Grain & Protein Bowls -->
+          <article class="menu-card" data-category="Grain & Protein Bowls" data-diet="High-Protein">
+            <div>
+              <div class="menu-card__badges">
+                <span class="tag-pill">Grain &amp; Protein Bowls</span>
+                <span class="tag-pill tag-pill--diet">High-Protein</span>
+              </div>
+              <h3 style="margin-top:12px;">Chargrilled Paneer &amp; Quinoa Harvest Bowl</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Warm tricolor quinoa, herb-marinated paneer tikka, bell peppers, house hummus &amp; tahini drizzle (28g protein).</p>
+            </div>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹285</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-order-item="Chargrilled Paneer & Quinoa Harvest Bowl">Inquire / Order</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="Grain & Protein Bowls" data-diet="Jain-Friendly Vegan">
+            <div>
+              <div class="menu-card__badges">
+                <span class="tag-pill">Grain &amp; Protein Bowls</span>
+                <span class="tag-pill tag-pill--diet">Jain-Friendly</span>
+                <span class="tag-pill tag-pill--diet">Vegan</span>
+              </div>
+              <h3 style="margin-top:12px;">Jowar Millet &amp; Raw Banana Nourish Bowl</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Steamed jowar millet, spiced raw banana cubes, green beans, toasted sesame, coconut-coriander chutney &amp; sprouts.</p>
+            </div>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹245</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-order-item="Jowar Millet & Raw Banana Nourish Bowl">Inquire / Order</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="Grain & Protein Bowls" data-diet="Vegan High-Protein">
+            <div>
+              <div class="menu-card__badges">
+                <span class="tag-pill">Grain &amp; Protein Bowls</span>
+                <span class="tag-pill tag-pill--diet">Vegan</span>
+                <span class="tag-pill tag-pill--diet">High-Protein</span>
+              </div>
+              <h3 style="margin-top:12px;">Mexican Black Bean &amp; Brown Rice Bowl</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Herbed brown rice, slow-simmered rajma &amp; black beans, charred corn, tomato salsa &amp; fresh avocado mash.</p>
+            </div>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹265</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-order-item="Mexican Black Bean & Brown Rice Bowl">Inquire / Order</button>
+            </div>
+          </article>
+
+          <!-- Wraps & Sandwiches -->
+          <article class="menu-card" data-category="Wraps & Sandwiches" data-diet="Vegan">
+            <div>
+              <div class="menu-card__badges">
+                <span class="tag-pill">Wraps &amp; Sandwiches</span>
+                <span class="tag-pill tag-pill--diet">Vegan</span>
+              </div>
+              <h3 style="margin-top:12px;">Multigrain Pesto Avocado Melt</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">House basil pesto (nut-free option), smashed avocado, crisp greens &amp; roasted tomato on toasted seeded sourdough.</p>
+            </div>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹240</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-order-item="Multigrain Pesto Avocado Melt">Inquire / Order</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="Wraps & Sandwiches" data-diet="High-Protein">
+            <div>
+              <div class="menu-card__badges">
+                <span class="tag-pill">Wraps &amp; Sandwiches</span>
+                <span class="tag-pill tag-pill--diet">High-Protein</span>
+              </div>
+              <h3 style="margin-top:12px;">Whole-Wheat Falafel &amp; Hummus Wrap</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Baked chickpea-herb falafel, beetroot hummus, pickled turnip &amp; crisp lettuce rolled in fresh whole-wheat tortilla.</p>
+            </div>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹215</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-order-item="Whole-Wheat Falafel & Hummus Wrap">Inquire / Order</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="Wraps & Sandwiches" data-diet="Jain-Friendly">
+            <div>
+              <div class="menu-card__badges">
+                <span class="tag-pill">Wraps &amp; Sandwiches</span>
+                <span class="tag-pill tag-pill--diet">Jain-Friendly</span>
+              </div>
+              <h3 style="margin-top:12px;">City Square Club Grilled Sandwich</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Jain-friendly multigrain club stacked with cucumber, capsicum, raw banana tikki, mint spread &amp; light cheese.</p>
+            </div>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹185</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-order-item="City Square Club Grilled Sandwich">Inquire / Order</button>
+            </div>
+          </article>
+
+          <!-- Fresh Cold-Pressed Juices -->
+          <article class="menu-card" data-category="Fresh Cold-Pressed Juices" data-diet="Jain-Friendly Vegan">
+            <div>
+              <div class="menu-card__badges">
+                <span class="tag-pill">Fresh Cold-Pressed Juices</span>
+                <span class="tag-pill tag-pill--diet">Jain-Friendly</span>
+                <span class="tag-pill tag-pill--diet">Vegan</span>
+              </div>
+              <h3 style="margin-top:12px;">Emerald Green Detox Press (300 ml)</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Cold-pressed green apple, cucumber, celery, spinach, mint &amp; lime. Zero added sugar, ice, or preservatives.</p>
+            </div>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹135</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-order-item="Emerald Green Detox Press">Inquire / Order</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="Fresh Cold-Pressed Juices" data-diet="Jain-Friendly Vegan">
+            <div>
+              <div class="menu-card__badges">
+                <span class="tag-pill">Fresh Cold-Pressed Juices</span>
+                <span class="tag-pill tag-pill--diet">Jain-Friendly</span>
+                <span class="tag-pill tag-pill--diet">Vegan</span>
+              </div>
+              <h3 style="margin-top:12px;">Valencia Citrus &amp; Turmeric Elixir</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Fresh mosambi &amp; Valencia orange cold-pressed with raw haldi, black pepper pinch &amp; chia seeds.</p>
+            </div>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹125</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-order-item="Valencia Citrus & Turmeric Elixir">Inquire / Order</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="Fresh Cold-Pressed Juices" data-diet="Vegan">
+            <div>
+              <div class="menu-card__badges">
+                <span class="tag-pill">Fresh Cold-Pressed Juices</span>
+                <span class="tag-pill tag-pill--diet">Vegan</span>
+              </div>
+              <h3 style="margin-top:12px;">ABC Vitality (Apple, Beet &amp; Carrot)</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Slow-extracted red carrot, beetroot, Fuji apple &amp; fresh ginger root — an afternoon favorite since the 2000s.</p>
+            </div>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹130</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-order-item="ABC Vitality Cold-Pressed Juice">Inquire / Order</button>
+            </div>
+          </article>
+        </div>
+
+        <div id="cellad-empty" class="empty-state">
+          <h3 style="margin-bottom:6px;">No items match that combination</h3>
+          <p style="margin-bottom:0;">Reset your dietary chip or search keyword to view all fresh dishes.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>M/S CELLAD EATERY</h4>
+          <p style="font-size:0.9rem; color:#C7D8CD;">A 30-year women-led partnership eatery serving fresh salads, grain bowls, wraps, and cold-pressed juices near Panjarapole Crossroads since 05/05/1996.</p>
+          <p style="font-size:0.84rem; color:#FDE4D8; margin-top:10px;">UDYAM-GJ-01-0024967 · NIC 56101 · DIC Ahmedabad</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Heritage (Since 1996)</a></li>
+            <li><a href="menu.html">Fresh Menu</a></li>
+            <li><a href="dining.html">Dining &amp; Group Boxes</a></li>
+            <li><a href="contact.html">Contact &amp; Location</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Dining Specialties</h4>
+          <ul>
+            <li>Signature Crisp Salads</li>
+            <li>Warm Quinoa &amp; Millet Bowls</li>
+            <li>Artisan Wraps &amp; Multigrain Melts</li>
+            <li>Zero-Sugar Cold-Pressed Juices</li>
+            <li>Jain &amp; Vegan Friendly Options</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Panjarapole Address</h4>
+          <ul>
+            <li>401, City Square Building, Near Jahanvee Restaurant, Near Panjarapole Crossroads, Ahmedabad, Gujarat – 380009</li>
+            <li>Registered Mobile: <strong>99*****564</strong></li>
+            <li>Email: <a href="mailto:shvyas@hotmail.com">shvyas@hotmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 1996–2026 M/S CELLAD EATERY. All rights reserved.</span>
+        <span>Incorporated 05/05/1996 · Udyam Registered 05/11/2020</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

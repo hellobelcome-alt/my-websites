@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equipment &amp; CFM Sizing Estimator | Nilesh Engineering — Vatva GIDC</title>
+  <meta name="description" content="Explore industrial fans & blowers, exhaust hoods, rolling/calendering machines, gaskets & spares, plus interactive CFM & duct sizing calculator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-meta">
+        <span class="udyam-pill">Udyam Reg: UDYAM-GJ-01-0024961</span>
+      </div>
+      <div class="topbar-meta">
+        <span><strong>NIC 28199:</strong> General-Purpose Machinery &amp; Air Systems Mfg.</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="48" height="48" rx="10" fill="#0F172A"/>
+          <circle cx="24" cy="24" r="14" stroke="#0D9488" stroke-width="2" stroke-dasharray="4 3"/>
+          <path d="M24 10V16M24 32V38M10 24H16M32 24H38M14.1 14.1L18.4 18.4M29.6 29.6L33.9 33.9M33.9 14.1L29.6 18.4M18.4 29.6L14.1 33.9" stroke="#5EEAD4" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="24" cy="24" r="5.5" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.5"/>
+          <circle cx="24" cy="24" r="2" fill="#0F172A"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">NILESH ENGINEERING</span>
+          <span class="brand-sub">Industrial Machinery Mfg. • Vatva GIDC</span>
+        </div>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link active" href="products.html">Equipment &amp; Machinery</a></li>
+          <li><a class="nav-link" href="quality.html">Quality &amp; Testing</a></li>
+          <li><a class="nav-link" href="contact.html">Contact / RFQ</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="contact.html">Submit Technical RFQ</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="Open navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span>Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <strong style="color:var(--slate);font-family:var(--font-display);">Navigation</strong>
+        <button class="btn btn-outline btn-sm" type="button" data-drawer-close>Close</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="products.html">Equipment &amp; Machinery</a></li>
+        <li><a href="quality.html">Quality &amp; Testing</a></li>
+        <li><a href="contact.html">Contact / RFQ</a></li>
+      </ul>
+      <a class="btn btn-primary" href="contact.html">Submit Technical RFQ</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Equipment &amp; Machinery</span></div>
+        <h1>Machinery Catalogue &amp; Exhaust CFM / Duct Estimator</h1>
+        <p>Filter our NIC 28199 equipment lines or use the airflow sizing calculator below to pre-fill an engineering RFQ.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Filterable Equipment Catalogue</span>
+          <h2>General-Purpose Industrial Machinery &amp; Components</h2>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-tabs" role="group" aria-label="Filter machinery by category">
+            <button class="filter-btn is-active" type="button" data-filter-equip="all">All Equipment</button>
+            <button class="filter-btn" type="button" data-filter-equip="fans">Industrial Fans &amp; Blowers</button>
+            <button class="filter-btn" type="button" data-filter-equip="hoods">Exhaust Hoods</button>
+            <button class="filter-btn" type="button" data-filter-equip="rolling">Rolling &amp; Calendering</button>
+            <button class="filter-btn" type="button" data-filter-equip="gaskets">Gaskets &amp; Parts</button>
+          </div>
+          <input class="search-input" type="search" data-equip-search placeholder="Search blower, hood, calender, gasket..." aria-label="Search machinery">
+        </div>
+
+        <div class="grid-3">
+          <article class="card equipment-card" data-equip-card data-equip-cat="fans">
+            <div>
+              <div class="service-meta">NIC 28199 • Industrial Fans &amp; Blowers</div>
+              <h3>Backward-Curved Centrifugal Blower</h3>
+              <p>High-efficiency static pressure blowers for dust collectors, scrubber lines, dryer exhausts, and boiler induced-draft (ID) duty.</p>
+              <ul class="checklist-mini">
+                <li>1,500 – 45,000 CFM capacity range</li>
+                <li>Direct-drive or V-belt driven pillow-block assembly</li>
+                <li>MS epoxy, SS 304/316, or FRP-lined casing</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline btn-sm" href="contact.html?equipment=Industrial+Fans+%26+Blowers&specs=RFQ+for+Backward-Curved+Centrifugal+Blower.">Add to Technical RFQ</a>
+          </article>
+
+          <article class="card equipment-card" data-equip-card data-equip-cat="fans">
+            <div>
+              <div class="service-meta">NIC 28199 • Industrial Fans &amp; Blowers</div>
+              <h3>Tube Axial &amp; Man-Cooler Shed Fans</h3>
+              <p>High-volume axial ventilation fans and heavy-duty pedestal/wall man-coolers engineered for foundry, forging, and warehouse airflow.</p>
+              <ul class="checklist-mini">
+                <li>Cast-aluminium or fabricated steel aerofoil blades</li>
+                <li>Flanged duct mounting with inspection door</li>
+                <li>Flameproof motor compatibility on request</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline btn-sm" href="contact.html?equipment=Industrial+Fans+%26+Blowers&specs=RFQ+for+Tube+Axial+%2F+Man-Cooler+Industrial+Fan.">Add to Technical RFQ</a>
+          </article>
+
+          <article class="card equipment-card" data-equip-card data-equip-cat="hoods">
+            <div>
+              <div class="service-meta">NIC 28199 • Exhaust Hoods</div>
+              <h3>Industrial &amp; Lab Fume Exhaust Hoods</h3>
+              <p>Canopy and walk-in exhaust hoods for acid pickling tanks, pharma reactors, powder-coating booths, and QC testing laboratories.</p>
+              <ul class="checklist-mini">
+                <li>SS 304 / SS 316 / PP-FRP chemical construction</li>
+                <li>Baffle grease or mist eliminator filter banks</li>
+                <li>Matched transition plenum &amp; damper collar</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline btn-sm" href="contact.html?equipment=Exhaust+Hoods&specs=RFQ+for+Industrial+%2F+Lab+Fume+Exhaust+Hood.">Add to Technical RFQ</a>
+          </article>
+
+          <article class="card equipment-card" data-equip-card data-equip-cat="hoods">
+            <div>
+              <div class="service-meta">NIC 28199 • Exhaust Hoods</div>
+              <h3>Commercial Kitchen &amp; Welding Canopy Hoods</h3>
+              <p>Seam-welded stainless steel island and wall-mounted exhaust hoods with oil drip channels and UL-style removable baffle filters.</p>
+              <ul class="checklist-mini">
+                <li>18G / 16G matte-finish SS 304 fabrication</li>
+                <li>Integrated fresh-air makeup plenum option</li>
+                <li>Custom length from 4 ft to 16+ ft</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline btn-sm" href="contact.html?equipment=Exhaust+Hoods&specs=RFQ+for+Commercial+Kitchen+%2F+Welding+Canopy+Hood.">Add to Technical RFQ</a>
+          </article>
+
+          <article class="card equipment-card" data-equip-card data-equip-cat="rolling">
+            <div>
+              <div class="service-meta">NIC 28199 • Rolling &amp; Calendering</div>
+              <h3>2-Roll &amp; 3-Roll Calendering Machines</h3>
+              <p>Precision-ground chilled alloy/steel calender rolls with heavy cast/fabricated housings for rubber sheeting, textile finishing, and polymer films.</p>
+              <ul class="checklist-mini">
+                <li>Precision nip-gap screw or hydraulic adjustment</li>
+                <li>Helical gearbox &amp; VFD speed control ready</li>
+                <li>Drilled roll core option for thermal oil / steam</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline btn-sm" href="contact.html?equipment=Rolling+%26+Calendering+Machines&specs=RFQ+for+Calendering+Machine.">Add to Technical RFQ</a>
+          </article>
+
+          <article class="card equipment-card" data-equip-card data-equip-cat="rolling">
+            <div>
+              <div class="service-meta">NIC 28199 • Rolling &amp; Calendering</div>
+              <h3>Sheet &amp; Plate Pinch Rolling Machines</h3>
+              <p>3-roller pyramid and initial-pinch plate bending machines for fabricating duct cylinders, tank shells, and structural cones.</p>
+              <ul class="checklist-mini">
+                <li>EN8 / EN19 hardened forged bending rollers</li>
+                <li>Manual or motorised top-roll lift</li>
+                <li>Drop-end yoke for closed cylinder removal</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline btn-sm" href="contact.html?equipment=Rolling+%26+Calendering+Machines&specs=RFQ+for+Sheet+%2F+Plate+Rolling+Machine.">Add to Technical RFQ</a>
+          </article>
+
+          <article class="card equipment-card" data-equip-card data-equip-cat="gaskets">
+            <div>
+              <div class="service-meta">NIC 28199 • Gaskets &amp; Machinery Parts</div>
+              <h3>Industrial Gaskets, Flange Joints &amp; Seals</h3>
+              <p>Precision-cut ring and full-face gaskets in PTFE, spiral-wound, CAF, neoprene, silicone, and graphite for process pipelines and ducts.</p>
+              <ul class="checklist-mini">
+                <li>ANSI / DIN / IS flange bolt-hole templates</li>
+                <li>High-temperature exhaust &amp; steam flange joints</li>
+                <li>Custom non-standard manhole &amp; hood seals</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline btn-sm" href="contact.html?equipment=Gaskets+%26+Machinery+Parts&specs=RFQ+for+Industrial+Gaskets+%26+Flange+Joints.">Add to Technical RFQ</a>
+          </article>
+
+          <article class="card equipment-card" data-equip-card data-equip-cat="gaskets">
+            <div>
+              <div class="service-meta">NIC 28199 • Gaskets &amp; Machinery Parts</div>
+              <h3>Machined Shafts, Hubs &amp; OEM Spares</h3>
+              <p>Lathe-turned impellers hubs, bearing pedestals, V-belt pulleys, coupling guards, and replacement general-purpose machinery components.</p>
+              <ul class="checklist-mini">
+                <li>EN8, EN24, MS, SS 304/316, and brass machining</li>
+                <li>Reverse-engineered from worn sample or CAD</li>
+                <li>Batch spares for Vatva &amp; Ahmedabad plants</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline btn-sm" href="contact.html?equipment=Gaskets+%26+Machinery+Parts&specs=RFQ+for+Machined+Shafts+%2F+Hubs+%2F+OEM+Spares.">Add to Technical RFQ</a>
+          </article>
+        </div>
+
+        <p data-empty-state style="display:none;text-align:center;padding:2rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);margin-top:1.5rem;">
+          No machinery lines matched your search. Clear the filter or select "All Equipment".
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="cfm-estimator">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Engineering Sizing Utility</span>
+          <h2>Exhaust Airflow (CFM) &amp; Circular Duct Sizing Estimator</h2>
+          <p>Compute indicative exhaust airflow (CFM), circular duct diameter, and blower motor horsepower from your hood footprint and capture velocity.</p>
+        </div>
+
+        <div class="estimator-wrap">
+          <form data-cfm-estimator>
+            <div class="form-grid">
+              <div class="field">
+                <label for="cfm-length">Hood Length (Feet)</label>
+                <input id="cfm-length" type="number" min="1" max="30" step="0.5" value="8" required>
+              </div>
+              <div class="field">
+                <label for="cfm-width">Hood Width / Depth (Feet)</label>
+                <input id="cfm-width" type="number" min="1" max="15" step="0.5" value="4" required>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="cfm-face-vel">Capture Face Velocity (FPM)</label>
+                <select id="cfm-face-vel">
+                  <option value="80">80 FPM — Light Vapour / Lab Canopy</option>
+                  <option value="100" selected>100 FPM — Commercial Kitchen / Process Hood</option>
+                  <option value="125">125 FPM — Heavy Fume / Welding / Acid Tank</option>
+                  <option value="150">150 FPM — High-Thermal / Dust Capture</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="cfm-duct-vel">Target Duct Transport Velocity (FPM)</label>
+                <select id="cfm-duct-vel">
+                  <option value="1500">1,500 FPM — Low-Noise Ventilation</option>
+                  <option value="1800" selected>1,800 FPM — Standard Fume / Kitchen Duct</option>
+                  <option value="2500">2,500 FPM — Fine Dust / Particulate Transport</option>
+                </select>
+              </div>
+            </div>
+
+            <button class="btn btn-slate" type="submit">Calculate Airflow &amp; Duct Size</button>
+            <p style="font-size:0.82rem;margin-top:0.85rem;margin-bottom:0;">
+              Formula: CFM = Capture Area (L × W) × Face Velocity (FPM). Final motor HP depends on duct bends, scrubber/filter pressure drop, and elevation.
+            </p>
+          </form>
+
+          <div class="estimator-result">
+            <div>
+              <span style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.08em;color:#99F6E4;font-weight:700;">Required Exhaust Capacity</span>
+              <div class="cfm-figure" id="cfm-output">3,200 CFM</div>
+
+              <div class="result-breakdown">
+                <div class="result-row">
+                  <span>Hood Capture Area</span>
+                  <strong id="cfm-area-output">32.0 sq. ft.</strong>
+                </div>
+                <div class="result-row">
+                  <span>Recommended Circular Duct Dia.</span>
+                  <strong id="cfm-duct-output">450 mm (18.0 in)</strong>
+                </div>
+                <div class="result-row">
+                  <span>Indicative Centrifugal Motor</span>
+                  <strong id="cfm-motor-output">2 HP (est. 2.5"–4" WG)</strong>
+                </div>
+                <div class="result-row">
+                  <span>Recommended MOC</span>
+                  <strong>SS 304 / Epoxy-Coated MS / FRP</strong>
+                </div>
+              </div>
+            </div>
+
+            <a id="cfm-rfq-link" class="btn btn-primary" href="contact.html?equipment=Exhaust+Hoods">Send These Sizing Specs to RFQ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">NILESH ENGINEERING</div>
+          <p style="color:#CBD5E1;font-size:0.92rem;">Proprietary Micro Manufacturing Enterprise in G.I.D.C. Vatva, Ahmedabad producing industrial fans, exhaust hoods, rolling machines, gaskets &amp; machinery parts.</p>
+          <span class="udyam-pill">UDYAM-GJ-01-0024961 • DIC Ahmedabad</span>
+        </div>
+        <div>
+          <div class="footer-title">Navigation</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Unit</a></li>
+            <li><a href="products.html">Equipment &amp; Machinery</a></li>
+            <li><a href="quality.html">Quality &amp; Testing</a></li>
+            <li><a href="contact.html">Contact / RFQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Machinery Lines</div>
+          <ul class="footer-links">
+            <li><a href="products.html">Industrial Fans &amp; Blowers</a></li>
+            <li><a href="products.html">Commercial &amp; Lab Exhaust Hoods</a></li>
+            <li><a href="products.html">Rolling &amp; Calendering Machines</a></li>
+            <li><a href="products.html">Gaskets, Joints &amp; OEM Parts</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Factory Address</div>
+          <p style="color:#CBD5E1;font-size:0.9rem;margin-bottom:0.6rem;">Shed No. 37, 96/1, Pushkar Industrial Estate-2, Opp. Macons, Phase-1, G.I.D.C. Vatva, Ahmedabad, Gujarat – 382445</p>
+          <p style="color:#CBD5E1;font-size:0.9rem;margin-bottom:0.4rem;">Registered Mobile: <strong>93*****090</strong></p>
+          <p style="font-size:0.9rem;margin:0;"><a href="mailto:rp401601@gmail.com" style="color:#5EEAD4;">rp401601@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2020–2026 Nilesh Engineering. Proprietary Micro Manufacturing Unit.</span>
+        <span>NIC 28199 • Phase-1, G.I.D.C. Vatva, Ahmedabad – 382445</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

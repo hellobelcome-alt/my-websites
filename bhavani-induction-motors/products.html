@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Catalog &amp; kW/HP Spec Helper | BHAVANI INDUCTION MOTORS — Ahmedabad</title>
+  <meta name="description" content="Explore three-phase induction motors, single-phase motors, flange/foot mounted frames, and special-purpose drives. Includes interactive kW to HP and RPM spec helper.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container">
+      <div class="strip-group">
+        <span><strong>Udyam Reg:</strong> UDYAM-GJ-01-0024962</span>
+      </div>
+      <div class="strip-group">
+        <span><strong>NIC 28299:</strong> Special-Purpose Machinery Mfg.</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="BHAVANI INDUCTION MOTORS Home">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="48" height="48" rx="8" fill="#0F2D52"/>
+          <circle cx="24" cy="24" r="15" stroke="#C85A17" stroke-width="3" stroke-dasharray="4 2"/>
+          <circle cx="24" cy="24" r="10" stroke="#93C5FD" stroke-width="1.8"/>
+          <circle cx="24" cy="24" r="4" fill="#E56B24"/>
+          <line x1="24" y1="9" x2="24" y2="14" stroke="#F8FAFC" stroke-width="2"/>
+          <line x1="24" y1="34" x2="24" y2="39" stroke="#F8FAFC" stroke-width="2"/>
+          <line x1="9" y1="24" x2="14" y2="24" stroke="#F8FAFC" stroke-width="2"/>
+          <line x1="34" y1="24" x2="39" y2="24" stroke="#F8FAFC" stroke-width="2"/>
+        </svg>
+        <span>
+          <span class="brand-title">BHAVANI INDUCTION MOTORS</span>
+          <span class="brand-sub">Industrial Motors &amp; Special-Purpose Drives</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html" class="active">Motors</a>
+        <a href="quality.html">Testing &amp; Build</a>
+        <a href="contact.html" class="nav-cta">Request Motor Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / Motor Catalog</div>
+      <h1>Industrial Motor Catalog &amp; Spec Helper</h1>
+      <p>Filter motor series by drive architecture or use our interactive kW &harr; HP &amp; RPM Spec Helper below to size your frame and request a tailored quote.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="section" id="specHelper">
+      <div class="container">
+        <div class="section-header" style="margin-bottom:1.5rem;">
+          <span class="kicker">Interactive Engineering Tool</span>
+          <h2>Motor Power / RPM Spec Helper (kW &harr; HP)</h2>
+          <p>Enter either Kilowatt (kW) or Horsepower (HP), choose your synchronous pole count and mounting type to estimate rated speed, shaft torque, 415V current, and IEC frame.</p>
+        </div>
+
+        <div class="panel">
+          <div class="helper-grid">
+            <div class="form-group" style="margin-bottom:0;">
+              <label for="specKw">Motor Power (kW)</label>
+              <input type="number" id="specKw" class="form-control" value="3.7" min="0.18" max="45" step="0.1">
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label for="specHp">Horsepower (HP)</label>
+              <input type="number" id="specHp" class="form-control" value="5.0" min="0.25" max="60" step="0.25">
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label for="specPole">Pole Count / Speed</label>
+              <select id="specPole" class="form-control">
+                <option value="2">2-Pole (~2880 RPM)</option>
+                <option value="4" selected>4-Pole (~1440 RPM)</option>
+                <option value="6">6-Pole (~960 RPM)</option>
+                <option value="8">8-Pole (~720 RPM)</option>
+              </select>
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label for="specMount">Mounting Option</label>
+              <select id="specMount" class="form-control">
+                <option value="B3 Foot Mounted">B3 Foot Mounted</option>
+                <option value="B5 Flange Mounted">B5 Flange Mounted</option>
+                <option value="B35 Foot + Flange">B35 Foot + Flange</option>
+                <option value="B14 Face Mounted">B14 Face Mounted</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="helper-output">
+            <div><span>Rated Shaft Speed</span><strong id="outRpm">1440 RPM (4-Pole)</strong></div>
+            <div><span>Approx. Rated Torque</span><strong id="outTorque">24.5 Nm</strong></div>
+            <div><span>Est. 3-Ph Full Load Current</span><strong id="outCurrent">~7.0 A @ 415V</strong></div>
+            <div><span>Suggested IEC Frame</span><strong id="outFrame">IEC 100L / 112M (B3 Foot Mounted)</strong></div>
+          </div>
+          <div style="margin-top:1rem; display:flex; justify-content:flex-end;">
+            <a id="helperQuoteLink" href="contact.html?product=3.70%20kW%20(5.0%20HP)%2C%204-Pole%201440%20RPM%2C%20B3%20Foot%20Mounted" class="btn btn-copper">Request Quote for This Specification &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-tabs" role="tablist" aria-label="Motor Categories">
+            <button class="filter-btn active" type="button" data-category="all">All Motors</button>
+            <button class="filter-btn" type="button" data-category="three-phase">Three-Phase Induction</button>
+            <button class="filter-btn" type="button" data-category="single-phase">Single-Phase Motors</button>
+            <button class="filter-btn" type="button" data-category="mounting">Flange/Foot Mounted</button>
+            <button class="filter-btn" type="button" data-category="special-purpose">Special-Purpose Drives</button>
+          </div>
+          <div class="search-box">
+            <input type="search" id="motorSearch" placeholder="Search kW, HP, IEC frame, B5, brake...">
+          </div>
+        </div>
+
+        <p id="motorCount" style="font-size:0.88rem; font-weight:600; color:var(--cobalt); margin-bottom:1.25rem;">Showing 9 of 9 motor series</p>
+
+        <div class="grid-3">
+          <!-- Three Phase -->
+          <article class="card motor-card" data-category="three-phase">
+            <span class="tag tag-copper">Three-Phase Induction</span>
+            <h3>BIM-3P Standard TEFC (0.37 – 7.5 kW)</h3>
+            <p>Compact cast-iron &amp; finned-aluminium three-phase squirrel-cage motors for lathes, hydraulic packs, and conveyors.</p>
+            <div class="spec-list">
+              <div><span>Power Range</span><strong>0.5 HP – 10 HP (0.37 – 7.5 kW)</strong></div>
+              <div><span>IEC Frame Sizes</span><strong>IEC 71 to 132M</strong></div>
+              <div><span>Speed / Poles</span><strong>2880 / 1440 / 960 RPM</strong></div>
+              <div><span>Protection / Class</span><strong>IP55 &bull; Class F Insulation</strong></div>
+            </div>
+            <div class="card-footer">
+              <a href="contact.html?product=BIM-3P%20Standard%20TEFC%20(0.37%20-%207.5%20kW)" class="btn btn-cobalt btn-sm">Request Motor Quote</a>
+            </div>
+          </article>
+
+          <article class="card motor-card" data-category="three-phase">
+            <span class="tag tag-copper">Three-Phase Induction</span>
+            <h3>BIM-HD Heavy-Duty Cast Iron (11 – 30 kW)</h3>
+            <p>Heavy cast-iron ribbed frame motors built for crushers, blowers, ball mills, and high-inertia industrial loads.</p>
+            <div class="spec-list">
+              <div><span>Power Range</span><strong>15 HP – 40 HP (11 – 30 kW)</strong></div>
+              <div><span>IEC Frame Sizes</span><strong>IEC 160M to 200L</strong></div>
+              <div><span>Bearings</span><strong>63xx Deep Groove / NU Roller</strong></div>
+              <div><span>Supply / Duty</span><strong>415V, 50Hz &bull; S1 Continuous</strong></div>
+            </div>
+            <div class="card-footer">
+              <a href="contact.html?product=BIM-HD%20Heavy-Duty%20Cast%20Iron%20(11%20-%2030%20kW)" class="btn btn-cobalt btn-sm">Request Motor Quote</a>
+            </div>
+          </article>
+
+          <article class="card motor-card" data-category="three-phase">
+            <span class="tag tag-copper">Three-Phase Induction</span>
+            <h3>BIM-IE2 High-Efficiency Series</h3>
+            <p>Low-loss silicon steel laminations and high-fill copper slots engineered to reduce plant kWh energy draw over 24/7 duty.</p>
+            <div class="spec-list">
+              <div><span>Power Range</span><strong>0.75 kW – 22 kW (1 – 30 HP)</strong></div>
+              <div><span>Efficiency Class</span><strong>IE2 Aligned (IS 12615)</strong></div>
+              <div><span>Temp Rise</span><strong>Class B Rise in Class F</strong></div>
+              <div><span>Mounting</span><strong>B3 / B5 / B35</strong></div>
+            </div>
+            <div class="card-footer">
+              <a href="contact.html?product=BIM-IE2%20High-Efficiency%20Series" class="btn btn-cobalt btn-sm">Request Motor Quote</a>
+            </div>
+          </article>
+
+          <!-- Single Phase -->
+          <article class="card motor-card" data-category="single-phase">
+            <span class="tag">Single-Phase Motors</span>
+            <h3>BIM-1P Cap-Start Cap-Run (CSCR)</h3>
+            <p>High-starting-torque single-phase 230V induction motors with centrifugal switch and dual capacitors for loaded starts.</p>
+            <div class="spec-list">
+              <div><span>Power Range</span><strong>0.5 HP – 3 HP (0.37 – 2.2 kW)</strong></div>
+              <div><span>Supply Voltage</span><strong>220–240V AC, 50 Hz</strong></div>
+              <div><span>Speed</span><strong>1440 RPM (4P) / 2880 RPM (2P)</strong></div>
+              <div><span>Application</span><strong>Compressors, Wood &amp; Chaff Machines</strong></div>
+            </div>
+            <div class="card-footer">
+              <a href="contact.html?product=BIM-1P%20Cap-Start%20Cap-Run%20(CSCR)" class="btn btn-cobalt btn-sm">Request Motor Quote</a>
+            </div>
+          </article>
+
+          <article class="card motor-card" data-category="single-phase">
+            <span class="tag">Single-Phase Motors</span>
+            <h3>BIM-1P Workshop &amp; Fan Duty (PSC)</h3>
+            <p>Permanent split capacitor single-phase motors offering quiet continuous operation for exhaust fans, coolers, and light tools.</p>
+            <div class="spec-list">
+              <div><span>Power Range</span><strong>0.25 HP – 1.5 HP</strong></div>
+              <div><span>Supply Voltage</span><strong>230V AC, 50 Hz</strong></div>
+              <div><span>Enclosure</span><strong>TEFC IP44 / IP54</strong></div>
+              <div><span>Thermal Protection</span><strong>Optional Built-in TOP</strong></div>
+            </div>
+            <div class="card-footer">
+              <a href="contact.html?product=BIM-1P%20Workshop%20%26%20Fan%20Duty" class="btn btn-cobalt btn-sm">Request Motor Quote</a>
+            </div>
+          </article>
+
+          <!-- Flange/Foot Mounted -->
+          <article class="card motor-card" data-category="mounting">
+            <span class="tag tag-copper">Flange/Foot Mounted</span>
+            <h3>B5 Large Flange &amp; B14 Face Mounted</h3>
+            <p>Precision spigot-machined flange end-shields for zero-misalignment direct mounting onto worm and helical gearboxes.</p>
+            <div class="spec-list">
+              <div><span>Mounting Codes</span><strong>IM B5 (FF) &amp; IM B14 (FT)</strong></div>
+              <div><span>Frame Range</span><strong>IEC 71 to 180L</strong></div>
+              <div><span>Shaft Tolerance</span><strong>DIN / IS Keyed j6/k6</strong></div>
+              <div><span>Orientation</span><strong>Horizontal or Vertical V1</strong></div>
+            </div>
+            <div class="card-footer">
+              <a href="contact.html?product=B5%20Large%20Flange%20%26%20B14%20Face%20Mounted" class="btn btn-cobalt btn-sm">Request Motor Quote</a>
+            </div>
+          </article>
+
+          <article class="card motor-card" data-category="mounting">
+            <span class="tag tag-copper">Flange/Foot Mounted</span>
+            <h3>B35 Combined Foot + Flange Motors</h3>
+            <p>Dual-support foot plus flange construction providing rigid base bolting alongside front flange coupling for heavy agitators.</p>
+            <div class="spec-list">
+              <div><span>Mounting Code</span><strong>IM B35 (IM 2001)</strong></div>
+              <div><span>Power Range</span><strong>1.5 kW – 22 kW</strong></div>
+              <div><span>Body Material</span><strong>FG 200 Cast Iron</strong></div>
+              <div><span>Terminal Box</span><strong>Top / Side Rotatable 90°</strong></div>
+            </div>
+            <div class="card-footer">
+              <a href="contact.html?product=B35%20Combined%20Foot%20%2B%20Flange%20Motors" class="btn btn-cobalt btn-sm">Request Motor Quote</a>
+            </div>
+          </article>
+
+          <!-- Special Purpose Drives -->
+          <article class="card motor-card" data-category="special-purpose">
+            <span class="tag">Special-Purpose Drives &bull; NIC 28299</span>
+            <h3>Electromagnetic Fail-Safe Brake Motors</h3>
+            <p>DC spring-applied fail-safe brake fitted at the non-drive end for hoists, cranes, indexing tables, and inclined conveyors.</p>
+            <div class="spec-list">
+              <div><span>Power Range</span><strong>0.5 HP – 15 HP (0.37 – 11 kW)</strong></div>
+              <div><span>Brake Rectifier</span><strong>190V DC Integrated in T-Box</strong></div>
+              <div><span>Manual Release</span><strong>Optional Lever Available</strong></div>
+              <div><span>Duty Cycle</span><strong>S4 Intermittent Switching</strong></div>
+            </div>
+            <div class="card-footer">
+              <a href="contact.html?product=Electromagnetic%20Fail-Safe%20Brake%20Motors" class="btn btn-cobalt btn-sm">Request Motor Quote</a>
+            </div>
+          </article>
+
+          <article class="card motor-card" data-category="special-purpose">
+            <span class="tag">Special-Purpose Drives &bull; NIC 28299</span>
+            <h3>Custom OEM Shaft &amp; Dual-Speed Drives</h3>
+            <p>Bespoke hollow/long shaft extensions, stepped shafts, Dahlander 2-speed windings, and VFD inverter-duty stator builds.</p>
+            <div class="spec-list">
+              <div><span>Shaft Customization</span><strong>Per Buyer CAD / Sample</strong></div>
+              <div><span>Speed Options</span><strong>720/1440 or 1440/2880 RPM</strong></div>
+              <div><span>VFD Suitability</span><strong>Class F + Spike-Resistant Wire</strong></div>
+              <div><span>Minimum Batch</span><strong>Single Prototype to OEM Lots</strong></div>
+            </div>
+            <div class="card-footer">
+              <a href="contact.html?product=Custom%20OEM%20Shaft%20%26%20Dual-Speed%20Drives" class="btn btn-cobalt btn-sm">Request Motor Quote</a>
+            </div>
+          </article>
+        </div>
+
+        <div id="motorEmpty" class="card" style="display:none; text-align:center; padding:2.25rem; margin-top:1.5rem;">
+          <h3>No matching motor series found</h3>
+          <p>Reset your search or select "All Motors", or contact our Bapunagar unit for custom winding &amp; shaft builds.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>BHAVANI INDUCTION MOTORS</h4>
+          <p>Manufacturer of industrial three-phase, single-phase, flange/foot mounted, and special-purpose induction motors in Bapunagar, Ahmedabad.</p>
+          <p><strong>Udyam:</strong> UDYAM-GJ-01-0024962<br><strong>DIC:</strong> Ahmedabad &bull; <strong>NIC:</strong> 28299</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About &amp; Udyam</a></li>
+            <li><a href="products.html">Motor Catalog</a></li>
+            <li><a href="quality.html">Testing &amp; Build</a></li>
+            <li><a href="contact.html">Contact &amp; Quote</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Motor Series</h4>
+          <ul class="footer-links">
+            <li><a href="products.html?cat=three-phase">Three-Phase Induction</a></li>
+            <li><a href="products.html?cat=single-phase">Single-Phase Motors</a></li>
+            <li><a href="products.html?cat=mounting">Flange / Foot Mounted</a></li>
+            <li><a href="products.html?cat=special-purpose">Special-Purpose Drives</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Workshop &amp; Contact</h4>
+          <p>11, Shivjyot Complex, Nr. Khodiyar Nagar Char Rasta, Block A, Bapunagar, Ahmedabad, Gujarat – 380024</p>
+          <p>
+            <strong>Email:</strong> <a href="mailto:sunilbarot62@gmail.com">sunilbarot62@gmail.com</a><br>
+            <strong>Mobile:</strong> 98*****270 (Registered Mobile)
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2024–2026 BHAVANI INDUCTION MOTORS. All rights reserved.</span>
+        <span>Udyam Reg: 05/11/2020 &bull; Inc.: 01/01/2024 &bull; Proprietary (Micro)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

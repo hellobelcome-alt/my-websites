@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Jay Baba ramdev fast-food — Thalis, Fast-Food &amp; Canteen Combos</title>
+  <meta name="description" content="Explore daily Gujarati thalis, fast-food snacks, corporate canteen menus, and masala chai from Jay Baba ramdev fast-food, Sola Bridge, Ahmedabad.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-strip__inner">
+      <div class="top-strip__meta">
+        <span class="top-strip__badge">MSME UDYAM-GJ-01-0024964</span>
+      </div>
+      <div class="top-strip__meta">
+        <span><strong>NIC 56292:</strong> Operation of Canteens &amp; Fast-Food Services</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand" aria-label="Jay Baba ramdev fast-food Home">
+        <svg class="brand__emblem" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="56" height="56" rx="14" fill="#FFF1E6" stroke="#C2410C" stroke-width="2"/>
+          <path d="M18 19C18 16.5 20.5 14.5 20.5 12" stroke="#D97706" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M28 17C28 14.2 30.5 12.2 30.5 9.5" stroke="#C2410C" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M38 19C38 16.5 40.5 14.5 40.5 12" stroke="#D97706" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M13 33C13 24.7 19.7 19 28 19C36.3 19 43 24.7 43 33H13Z" fill="#C2410C"/>
+          <circle cx="28" cy="18" r="2.6" fill="#D97706"/>
+          <rect x="10" y="36" width="36" height="4.5" rx="2.25" fill="#291710"/>
+          <path d="M16 44H40" stroke="#D97706" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <div class="brand__text">
+          <span class="brand__name">Jay Baba ramdev fast-food</span>
+          <span class="brand__sub">Canteen &amp; Daily Kitchen · Sola, Ahmedabad</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        Menu
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="catering.html">Canteen Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="catering.html#estimator" class="btn btn-primary btn-sm">Canteen Estimator</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>Daily Menu</span>
+        </nav>
+        <h1>100% Vegetarian Daily Menu &amp; Canteen Lineup</h1>
+        <p class="lead">Filter by service category or search dishes across our Satyasurya Complex walk-in counter and institutional canteen contract offerings.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-tabs" role="tablist" aria-label="Menu Categories">
+            <button type="button" class="filter-btn is-active" data-category="all">All Items</button>
+            <button type="button" class="filter-btn" data-category="Daily Thalis & Combos">Daily Thalis &amp; Combos</button>
+            <button type="button" class="filter-btn" data-category="Fast-Food & Snacks">Fast-Food &amp; Snacks</button>
+            <button type="button" class="filter-btn" data-category="Corporate Canteen Menus">Corporate Canteen Menus</button>
+            <button type="button" class="filter-btn" data-category="Tea & Beverages">Tea &amp; Beverages</button>
+          </div>
+
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <label for="menu-search" class="sr-only">Search menu items</label>
+            <input type="search" id="menu-search" placeholder="Search poha, thali, vada pav, chai...">
+          </div>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; font-size:0.88rem; color:var(--ink-muted);">
+          <span id="menu-count">12 items shown</span>
+          <span>Pure Veg · Jain preparations available on request for group &amp; canteen orders</span>
+        </div>
+
+        <div id="menu-grid" class="menu-grid">
+          <!-- Daily Thalis & Combos -->
+          <article class="menu-item" data-category="Daily Thalis & Combos">
+            <div>
+              <div class="menu-item__top">
+                <span class="menu-item__cat">Daily Thalis &amp; Combos</span>
+                <span class="veg-dot" title="100% Vegetarian"></span>
+              </div>
+              <h3 style="margin-top:12px;">Standard Gujarati Lunch Thali</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">2 seasonal sabzis, Gujarati dal or kadhi, steamed rice, 4 soft phulka rotis, roasted papad, pickle &amp; fresh buttermilk.</p>
+            </div>
+            <div class="menu-item__meta">
+              <span class="menu-item__price">₹95</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-inquire-item="Standard Gujarati Lunch Thali">Request Quote</button>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="Daily Thalis & Combos">
+            <div>
+              <div class="menu-item__top">
+                <span class="menu-item__cat">Daily Thalis &amp; Combos</span>
+                <span class="veg-dot" title="100% Vegetarian"></span>
+              </div>
+              <h3 style="margin-top:12px;">Executive Office Special Thali</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Paneer special + seasonal veg, dal tadka, jeera rice, 4 butter rotis, gulab jamun / sweet, salad &amp; chaas.</p>
+            </div>
+            <div class="menu-item__meta">
+              <span class="menu-item__price">₹130</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-inquire-item="Executive Office Special Thali">Request Quote</button>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="Daily Thalis & Combos">
+            <div>
+              <div class="menu-item__top">
+                <span class="menu-item__cat">Daily Thalis &amp; Combos</span>
+                <span class="veg-dot" title="100% Vegetarian"></span>
+              </div>
+              <h3 style="margin-top:12px;">Kathiyawadi Bhakri &amp; Kadhi-Khichdi</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">2 crisp wheat/bajra bhakris, lasaniya bataka or sev tameta, spiced moong dal khichdi &amp; warm kadhi.</p>
+            </div>
+            <div class="menu-item__meta">
+              <span class="menu-item__price">₹90</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-inquire-item="Kathiyawadi Bhakri & Kadhi-Khichdi">Request Quote</button>
+            </div>
+          </article>
+
+          <!-- Fast-Food & Snacks -->
+          <article class="menu-item" data-category="Fast-Food & Snacks">
+            <div>
+              <div class="menu-item__top">
+                <span class="menu-item__cat">Fast-Food &amp; Snacks</span>
+                <span class="veg-dot" title="100% Vegetarian"></span>
+              </div>
+              <h3 style="margin-top:12px;">Mumbai-Style Bataka Vada Pav</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Hot spiced potato vada in butter-toasted ladi pav with dry garlic peanut chutney and fried green chilli.</p>
+            </div>
+            <div class="menu-item__meta">
+              <span class="menu-item__price">₹25</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-inquire-item="Mumbai-Style Bataka Vada Pav">Request Quote</button>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="Fast-Food & Snacks">
+            <div>
+              <div class="menu-item__top">
+                <span class="menu-item__cat">Fast-Food &amp; Snacks</span>
+                <span class="veg-dot" title="100% Vegetarian"></span>
+              </div>
+              <h3 style="margin-top:12px;">Veg Cheese Grilled Sandwich</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Three-layer jumbo bread filled with cucumber, tomato, capsicum, boiled potato, green mint chutney &amp; grated cheese.</p>
+            </div>
+            <div class="menu-item__meta">
+              <span class="menu-item__price">₹75</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-inquire-item="Veg Cheese Grilled Sandwich">Request Quote</button>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="Fast-Food & Snacks">
+            <div>
+              <div class="menu-item__top">
+                <span class="menu-item__cat">Fast-Food &amp; Snacks</span>
+                <span class="veg-dot" title="100% Vegetarian"></span>
+              </div>
+              <h3 style="margin-top:12px;">Kutchi Dabeli &amp; Punjabi Samosa Plate</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Roasted masala peanuts, pomegranate &amp; sev dabeli or crisp aloo-mutter samosas (2 pcs) with date-tamarind chutney.</p>
+            </div>
+            <div class="menu-item__meta">
+              <span class="menu-item__price">₹30 – ₹40</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-inquire-item="Kutchi Dabeli & Punjabi Samosa Plate">Request Quote</button>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="Fast-Food & Snacks">
+            <div>
+              <div class="menu-item__top">
+                <span class="menu-item__cat">Fast-Food &amp; Snacks</span>
+                <span class="veg-dot" title="100% Vegetarian"></span>
+              </div>
+              <h3 style="margin-top:12px;">Kanda Poha &amp; Nylon Khaman Combo</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Morning favorite: mustard-tempered flattened rice with roasted peanuts paired with soft steamed besan khaman.</p>
+            </div>
+            <div class="menu-item__meta">
+              <span class="menu-item__price">₹45</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-inquire-item="Kanda Poha & Nylon Khaman Combo">Request Quote</button>
+            </div>
+          </article>
+
+          <!-- Corporate Canteen Menus -->
+          <article class="menu-item" data-category="Corporate Canteen Menus">
+            <div>
+              <div class="menu-item__top">
+                <span class="menu-item__cat">Corporate Canteen Menus</span>
+                <span class="veg-dot" title="100% Vegetarian"></span>
+              </div>
+              <h3 style="margin-top:12px;">Factory Shift Full-Day Meal Plan</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Morning tea + poha/thepla, midday unlimited dal-rice-roti-sabzi canteen counter, and 4:30 PM chai-biscuit service.</p>
+            </div>
+            <div class="menu-item__meta">
+              <span class="menu-item__price">Contract</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-inquire-item="Factory Shift Full-Day Meal Plan">Request Quote</button>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="Corporate Canteen Menus">
+            <div>
+              <div class="menu-item__top">
+                <span class="menu-item__cat">Corporate Canteen Menus</span>
+                <span class="veg-dot" title="100% Vegetarian"></span>
+              </div>
+              <h3 style="margin-top:12px;">Hospital &amp; Clinic Staff Mess Plan</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Low-spice, hygienic lunch &amp; night-shift dinner trays packed or served hot on-site for medical &amp; nursing teams.</p>
+            </div>
+            <div class="menu-item__meta">
+              <span class="menu-item__price">Contract</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-inquire-item="Hospital & Clinic Staff Mess Plan">Request Quote</button>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="Corporate Canteen Menus">
+            <div>
+              <div class="menu-item__top">
+                <span class="menu-item__cat">Corporate Canteen Menus</span>
+                <span class="veg-dot" title="100% Vegetarian"></span>
+              </div>
+              <h3 style="margin-top:12px;">School &amp; Coaching Hub Snack Counter</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Recess-ready portions: steamed idli-sambhar, handvo, veg puff, paratha rolls, and fortified milk/lemonade.</p>
+            </div>
+            <div class="menu-item__meta">
+              <span class="menu-item__price">Contract</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-inquire-item="School & Coaching Hub Snack Counter">Request Quote</button>
+            </div>
+          </article>
+
+          <!-- Tea & Beverages -->
+          <article class="menu-item" data-category="Tea & Beverages">
+            <div>
+              <div class="menu-item__top">
+                <span class="menu-item__cat">Tea &amp; Beverages</span>
+                <span class="veg-dot" title="100% Vegetarian"></span>
+              </div>
+              <h3 style="margin-top:12px;">Adrak Elaichi Masala Chai (Flask / Cup)</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Slow-brewed Assam tea with fresh crushed ginger and green cardamom. Available per cup or 10/20/50-cup office flasks.</p>
+            </div>
+            <div class="menu-item__meta">
+              <span class="menu-item__price">₹15 / cup</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-inquire-item="Adrak Elaichi Masala Chai Flasks">Request Quote</button>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="Tea & Beverages">
+            <div>
+              <div class="menu-item__top">
+                <span class="menu-item__cat">Tea &amp; Beverages</span>
+                <span class="veg-dot" title="100% Vegetarian"></span>
+              </div>
+              <h3 style="margin-top:12px;">Jeera Tadka Chaas &amp; Nimbu Shikanji</h3>
+              <p style="font-size:0.9rem; color:var(--ink-muted);">Chilled churned buttermilk with roasted cumin and mint, plus fresh Ahmedabad-summer salted/sweet lime cooler.</p>
+            </div>
+            <div class="menu-item__meta">
+              <span class="menu-item__price">₹20 – ₹25</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-inquire-item="Jeera Tadka Chaas & Nimbu Shikanji">Request Quote</button>
+            </div>
+          </article>
+        </div>
+
+        <div id="menu-empty" class="empty-state">
+          <h3 style="margin-bottom:6px;">No matching dishes found</h3>
+          <p style="margin-bottom:0;">Try clearing your search keyword or switching back to "All Items".</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Jay Baba ramdev fast-food</h4>
+          <p style="font-size:0.9rem; color:#DEC8B6;">Women-led Proprietary Micro Enterprise delivering hygienic daily thalis, snacks, and concession canteen services across Ahmedabad since January 2020.</p>
+          <p style="font-size:0.84rem; color:#FCD34D; margin-top:10px;">UDYAM-GJ-01-0024964 · NIC 56292 · DIC Ahmedabad</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Enterprise</a></li>
+            <li><a href="menu.html">Daily Menu</a></li>
+            <li><a href="catering.html">Canteen Services</a></li>
+            <li><a href="contact.html">Contact &amp; Inquiry</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Service Scope</h4>
+          <ul>
+            <li>Factory &amp; Warehouse Canteens</li>
+            <li>Corporate Office Meal Desks</li>
+            <li>School &amp; College Cafeterias</li>
+            <li>Hospital Staff Mess Contracts</li>
+            <li>Walk-In Fast-Food Counter</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Registered Office</h4>
+          <ul>
+            <li>00, Satyasurya Complex, Opp. Sarvoday-2, Sola Bridge, Sola, Ahmedabad, Gujarat – 380061</li>
+            <li>Registered Mobile: <strong>70*****379</strong></li>
+            <li>Email: <a href="mailto:Mayadevi777@gmail.com">Mayadevi777@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2020–2026 Jay Baba ramdev fast-food. All rights reserved.</span>
+        <span>Incorporated 01/01/2020 · Udyam Registered 05/11/2020</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
